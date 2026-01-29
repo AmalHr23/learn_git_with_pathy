@@ -1,0 +1,6 @@
+- التعامل مع الـCommand Line
+- مسارات الملفات والفرق بينها
+- ما هو الـVirsion Control و Git
+- الفرق بين Git و GitHub
+- تجهيز بيئة العمل والفائدة من Git Bash
+
